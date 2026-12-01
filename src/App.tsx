@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-      <FeedPage key="qa-conflict" />
+      <FeedPage />
     </>
   )
 }
